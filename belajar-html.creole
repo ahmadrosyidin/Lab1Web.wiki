@@ -1,6 +1,6 @@
-{{https://github.com/ahmadrosyidin/Lab1Web/issues/1#issue-844455092}}
+
 langkah pertama membuat body html menggunakan aplikasi teks editor(visual studio code).
-{{https://github.com/ahmadrosyidin/Lab1Web/issues/1#issue-844455092}}
+
 membuat paragraf pertama dengan fungsi <p> atau bisa juga menggunakan fungsi <br> agar jarak dari paragraf ke paragraf berikutnya panjang.
  
  
